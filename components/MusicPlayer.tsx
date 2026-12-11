@@ -6,7 +6,7 @@ import { Play, Pause, Volume2, VolumeX, Music2 } from "lucide-react";
 // 👉 To swap the music later: replace the file in /public and update `src` + `title` here.
 // Add more entries to create a playlist (Next button appears automatically).
 const TRACKS = [
-  { title: "Now Playing", artist: "Amos Osaze Abu", src: "/audio/track-1.mp3" },
+  { title: "For My Hand", artist: "Amos Osaze Abu", src: "/audio/track-1.mp3?v=2" },
 ];
 
 export default function MusicPlayer() {
