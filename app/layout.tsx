@@ -3,6 +3,7 @@ import React from "react";
 import "./globals.css";
 import CustomCursor from "@/components/CustomCursor";
 import ScrollProgress from "@/components/ScrollProgress";
+import MusicPlayer from "@/components/MusicPlayer";
 
 export const metadata: Metadata = {
   title: "Amos Osaze Abu — Digital Product Designer",
@@ -59,6 +60,7 @@ export default function RootLayout({
         <ScrollProgress />
         <CustomCursor />
         {children}
+        <MusicPlayer />
       </body>
     </html>
   );
